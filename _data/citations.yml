@@ -1,18 +1,22 @@
 metadata:
-  last_updated: '2026-10-30'
+  last_updated: '2026-12-22'
 papers:
   7IUdEDYAAAAJ:IjCSPb-OGe4C:
     citations: 0
     title: Bayesian Modeling and Inference for Complex Dependent Non-Gaussian Data
     year: '2025'
   7IUdEDYAAAAJ:UeHWp8X0CEIC:
-    citations: 1
+    citations: 2
     title: "Bayesian Inference for Spatially\u2010Temporally Misaligned Data Using Predictive Stacking"
     year: '2026'
   7IUdEDYAAAAJ:W7OEmFMy1HYC:
-    citations: 19
+    citations: 22
     title: Bayesian Inference for Spatial-Temporal Non-Gaussian Data Using Predictive Stacking
     year: '2025'
+  7IUdEDYAAAAJ:WF5omc3nYNoC:
+    citations: 2
+    title: The uneven rise of AI-generated web content
+    year: '2026'
   7IUdEDYAAAAJ:YsMSGLbcyi4C:
     citations: 0
     title: Rashomon-Seeded Annealing for Robust Bayesian Inference in Factorial Designs
@@ -26,6 +30,6 @@ papers:
     title: Bayesian hierarchical modeling and inference for mechanistic systems in industrial hygiene
     year: '2024'
   7IUdEDYAAAAJ:zYLM7Y9cAGgC:
-    citations: 4
+    citations: 5
     title: 'spStack: Bayesian Geostatistics Using Predictive Stacking'
     year: '2024'
